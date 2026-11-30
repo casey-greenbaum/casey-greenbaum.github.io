@@ -42,7 +42,7 @@ GIS Specialist with a cultural resource management background, experienced in Ar
 
 ### Professional Skills 
 #### GIS and Software
-ArcGIS Pro, ArcGIS Online, ArcGIS Field Maps, QGIS, SQL, PastPerfect, Microsoft Office Suite, database management 
+ArcGIS Pro, ArcGIS Online, ArcGIS Field Maps, QGIS, SQL, PastPerfect, Microsoft Office Suite, map design, database management 
 #### Field Methods
 Archaeological survey and excavation (Phase I, II, and III), GPS data collection, site documentation, artifact handling, cataloging and analysis, record keeping 
 
