@@ -26,16 +26,16 @@ GIS Specialist with a cultural resource management background, experienced in Ar
 * **Performed Phase I, II, and III archaeological investigations** at sites across New England, including shovel testing, unit excavation, and data recovery 
 * Conducted pedestrian surveys to identify archaeological and natural resources to assess cultural significance 
 
-**Delaware State Parks - _Conservation and Preservation Specialist Intern_** - Dover, DE Jun - Aug 2024                                  
+**Delaware State Parks - _Conservation and Preservation Specialist Intern_** - Dover, DE | Jun - Aug 2024                                  
 * Worked with the Delaware State Archaeologist to assist in archaeological fieldwork and surveys across Delaware State Parks
 * Worked alongside the Collections Manager to clean, catalog, inventory, and rehouse artifacts in various state park collections, using both physical records and PastPerfect to record and manage collections data 
 
-**American Museum of Natural History - _North American Archaeology Intern_** | Jan - Apr 2024
+**American Museum of Natural History - _North American Archaeology Intern_** - New York, NY | Jan - Apr 2024
 * Conducted artifact analysis and documentation of primarily Indigenous ceramics in compliance with NAGPRA regulations
 * Cleaned, cataloged, inventoried, and rehoused artifacts in both pre-contact and historic collections
 * Assisted with data entry projects, maintaining both physical records and entries in the museum’s collections database
 
-**Adelphi University Archaeology Lab - _Research Assistant_** | 2021 - 2023
+**Adelphi University Archaeology Lab - _Research Assistant_** - Garden City, NY | 2021 - 2023
 * Cataloged and organized lithic artifacts from Holzman site in interior Alaska
 * Managed artifact data in Microsoft Access, performing data entry and maintaining database organization 
 * Compiled gastrolith data for _Lithic and Hearth Analyses from the late Pleistocene Holzman Site, Shaw Creek, Alaska_
